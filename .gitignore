@@ -1,0 +1,6 @@
+# Ignore model files
+*.onnx
+*.onnx.json
+
+# Optional: ignore env files
+.env
